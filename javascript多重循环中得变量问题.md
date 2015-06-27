@@ -8,7 +8,11 @@
 ```javascript
 for(var i = 0;i<5;i++){
     console.log(i)
-    for(var i = 0;i)
-
+    (function(){
+        for(var i = 0;i<8;i++){
+             console.log(i);
+        }
+    })();
 }
 ```
+怎么样，不错吧~
