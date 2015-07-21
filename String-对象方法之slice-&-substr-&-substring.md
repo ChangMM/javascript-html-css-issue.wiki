@@ -10,7 +10,7 @@
 
 方法会返回一个新的字符串。包括字符串 `stringObject` 从 `start` 开始（包括 `start`）到 `end` 结束（不包括 `end`）为止的所有字符。
 
-注意：`String` 对象的方法 `slice()`、`substring()` 和 `substr()` 都可返回字符串的指定部分。强烈建议在所有场合都使用 `slice()` 方法。
+**注意：`String` 对象的方法 `slice()`、`substring()` 和 `substr()` 都可返回字符串的指定部分。强烈建议在所有场合都使用 `slice()` 方法。**
 
 ``` javascript
 var str = "Hello Microsoft!";
