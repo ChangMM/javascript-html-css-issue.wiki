@@ -27,7 +27,7 @@
 　　　　setTimeout(tasks,5000);
 　　　　return dtd.promise(); // 返回promise对象
 　　};
-　　$.Deferred(wait())
+　　$.Deferred(wait) //是 wait 而不是 wait() 
 　　.done(function(){ alert("哈哈，成功了！"); })
 　　.fail(function(){ alert("出错啦！"); });
 ```
@@ -45,10 +45,12 @@ var wait = function(dtd){
 　return dtd.promise(); // 返回promise对象  
 }
 
-wait.done(function(){ alert("哈哈，成功了！"); })
-　　.fail(function(){ alert("出错啦！"); });
-
 var dtd = $.Deferred();
 dtd.promise(wait);
+
+wait.done(function(){ alert("哈哈，成功了！"); })  //必须在上句之后
+　　.fail(function(){ alert("出错啦！"); });
+
+
 wait(dtd);
 ```
